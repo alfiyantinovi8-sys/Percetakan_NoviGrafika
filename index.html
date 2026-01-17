@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novi Grafika - Pelangi Kreativitas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fcfcfc;
+            color: #444;
+        }
+
+        /* --- Rainbow Hero Section --- */
+        .hero-rainbow {
+            background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #ffd1ff, #a1c4fd, #c2e9fb, #d4fc79);
+            background-size: 400% 400%;
+            animation: rainbowFlow 15s ease infinite;
+            padding: 100px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        @keyframes rainbowFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .hero-rainbow h1 {
+            font-size: 4rem;
+            margin: 0;
+            text-shadow: 3px 3px 15px rgba(0,0,0,0.1);
+        }
+
+        /* --- Sticky Navigation --- */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #666;
+            margin: 5px 12px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: #ff6b6b; transform: translateY(-2px); }
+
+        /* --- Galeri Kami (g1 - g4) --- */
+        .gallery-title {
+            text-align: center;
+            padding-top: 40px;
+            font-weight: 700;
+            color: #ff6b6b;
+        }
+
+        .main-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            padding: 20px;
+            background: #fff;
+        }
+
+        .img-box {
+            height: 200px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.4s;
+            background: #f0f0f0;
+        }
+
+        .img-box:hover { transform: scale(1.05); }
+        .img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* --- Services Section (m1 - m10) --- */
+        .container { max-width: 1200px; margin: auto; padding: 60px 20px; }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            background: linear-gradient(to right, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 25px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border: 1px solid #eee;
+            transition: 0.3s;
+        }
+
+        .service-card:hover { 
+            border-color: #ff9a9e;
+            transform: translateY(-10px);
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 180px;
+            border-radius: 20px;
+            object-fit: cover;
+            margin-bottom: 15px;
+            background: #f0f0f0;
+        }
+
+        .btn-order {
+            background: linear-gradient(to right, #ff9a9e, #ff6b6b);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 15px;
+            font-weight: bold;
+            width: 100%;
+        }
+
+        footer {
+            background: #fdfdfd;
+            text-align: center;
+            padding: 60px 20px;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 768px) {
+            .hero-rainbow h1 { font-size: 2.5rem; }
+            nav a { font-size: 0.7rem; margin: 5px 8px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero-rainbow" id="beranda">
+        <h1>Novi Grafika</h1>
+        <p>Kebahagiaan dalam Setiap Cetakan</p>
+    </section>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#galeri">Galeri Kami</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#kontak">Hubungi</a>
+    </nav>
+
+    <h2 class="gallery-title" id="galeri">GALERI KAMI</h2>
+    <div class="main-gallery">
+        <div class="img-box"><img src="g1.jpg" alt="Galeri 1"></div>
+        <div class="img-box"><img src="g2.jpg" alt="Galeri 2"></div>
+        <div class="img-box"><img src="g3.jpg" alt="Galeri 3"></div>
+        <div class="img-box"><img src="g4.jpg" alt="Galeri 4"></div>
+    </div>
+
+    <section class="container" id="layanan">
+        <h2 class="section-title">Solusi Cetak Lengkap</h2>
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <img src="m1.jpg" alt="Menu 1">
+                <h3>Undangan Premium</h3>
+                <p>Cetak undangan pernikahan mewah.</p>
+                <button class="btn-order">Order</button>
+            </div>
+
+            <div class="service-card">
+                <img src="m2.jpg" alt="Menu 2">
+                <h3>Sablon Kaos</h3>
+                <p>Kualitas DTF & Manual terbaik.</p>
+                <button class="btn-order">Order</button>
+            </div>
+
+            <div class="service-card">
+                <img src="m3.jpg" alt="Menu 3">
+                <h3>Merchandise</h3>
+                <p>Mug, Tumbler, dan Pin custom.</p>
+                <button class="btn-order">Order Grosir</button>
+            </div>
+
+            <div class="service-card">
+                <img src="m4.jpg" alt="Menu 4">
+                <h3>Banner & Billboard</h3>
+                <p>Cetak outdoor tahan cuaca.</p>
+                <button class="btn-order">Order</button>
+            </div>
+
+            <div class="service-card">
+                <img src="m5.jpg" alt="Menu 5">
+                <h3>Stiker Label</h3>
+                <p>Label produk & kemasan kromo.</p>
+                <button class="btn-order">Order Stiker</button>
+            </div>
+
+            <div class="service-card">
+                <img src="m6.jpg" alt="Menu 6">
+                <h3>Buku & Majalah</h3>
+                <p>Katalog, nota NCR, dan brosur.</p>
+                <button class="btn-order">Order</button>
+            </div>
+
+            <div class="service-card">
+                <img src="m7.jpg" alt="Menu 7">
+                <h3>Kartu Nama</h3>
+                <p>Bisnis kartu eksklusif.</p>
+                <button class="btn-order">Order</button>
+            </div>
+
+            <div class="service-card">
+                <img src="m8.jpg" alt="Menu 8">
+                <h3>Kalender Custom</h3>
+                <p>Kalender dinding & meja.</p>
+                <button class="btn-order">Order</button>
+            </div>
+
+            <div class="service-card">
+                <img src="m9.jpg" alt="Menu 9">
+                <h3>Nota & Kwitansi</h3>
+                <p>Cetak nota NCR rangkap.</p>
+                <button class="btn-order">Order</button>
+            </div>
+
+            <div class="service-card">
+                <img src="m10.jpg" alt="Menu 10">
+                <h3>Undangan Digital</h3>
+                <p>Link undangan kekinian.</p>
+                <button class="btn-order">Order</button>
+            </div>
+
+            <div class="service-card">
+                <img src="m11.jpg" alt="Menu 9">
+                <h3>Visual Undangan</h3>
+                <p>Undangan Vidio Kekinian.</p>
+                <button class="btn-order">Order</button>
+            </div>
+
+            <div class="service-card">
+                <img src="m12.jpg" alt="Menu 10">
+                <h3>Print</h3>
+                <p>Print Warna (Hitam Putih).</p>
+                <button class="btn-order">Order</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container" id="kontak" style="background: #fff; border-radius: 30px; margin-bottom: 50px; box-shadow: 0 10px 40px rgba(0,0,0,0.05); overflow: hidden;">
+        <h2 class="section-title">Hubungi Kami</h2>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 20px;">
+            
+            <div style="padding: 10px;">
+                <h3 style="color: #ff6b6b; margin-top: 0;">Kirim Pesan</h3>
+                <form action="#">
+                    <div style="margin-bottom: 15px;">
+                        <input type="text" placeholder="Nama Anda" style="width: 100%; padding: 12px; border: 1px solid #eee; border-radius: 10px; font-family: 'Poppins'; box-sizing: border-box;">
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <textarea rows="4" placeholder="Tulis pesan atau detail pesanan Anda di sini..." style="width: 100%; padding: 12px; border: 1px solid #eee; border-radius: 10px; font-family: 'Poppins'; box-sizing: border-box; resize: vertical;"></textarea>
+                    </div>
+                    <button type="submit" class="btn-order" style="width: 100%;">Kirim Pesan</button>
+                </form>
+
+                <div style="margin-top: 30px; border-top: 1px solid #eee; padding-top: 20px;">
+                    <p>📍 <strong>Alamat:</strong> Jl. Kp. Pengrango, Lambangsari, Kec. Bojonegara, Kabupaten Serang, Banten</p>
+                    <p>📞 <strong>WhatsApp:</strong> 082112281089</p>
+                    <a href="https://maps.google.com/?q=Novi+Grafika" target="_blank" style="text-decoration: none; color: #4ecdc4; font-weight: bold; font-size: 0.9rem;">
+                        ➔ Buka di Google Maps
+                    </a>
+                </div>
+            </div>
+
+            <div style="height: 400px; border-radius: 20px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                <iframe 
+                    src="https://maps.app.goo.gl/wkgzP1r4d2G5eVhc7"
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p style="font-size: 0.8rem; color: #888;">© 2026 Novi Grafika Pelangi - Dibuat dengan penuh warna.</p>
+    </footer>
+
+</body>
+</html> 
